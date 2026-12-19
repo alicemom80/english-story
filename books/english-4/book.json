@@ -1,0 +1,267 @@
+{
+  "id": "english-4",
+  "title": "Hide and Seek",
+  "series": "영어편",
+  "level": 4,
+  "ages": "2~5세",
+  "cover": "1.webp",
+  "app": "",
+  "lang": "en",
+  "metaText": "English · Ages 2-5",
+  "captions": "one",
+  "talk": [
+    {
+      "text": "Which friends did Elephant find?",
+      "ko": "코끼리가 숨바꼭질에서 찾은 친구는 누구누구인가요?",
+      "page": 6
+    },
+    {
+      "text": "Who was on Elephant's nose?",
+      "ko": "코끼리 코 위에는 누가 있었나요?",
+      "page": 8
+    },
+    {
+      "text": "Where would you hide?",
+      "ko": "나라면 어디에 숨고 싶나요?",
+      "page": 8
+    }
+  ],
+  "pages": [
+    {
+      "image": "1.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "Hide and seek! Elephant is the seeker.",
+          "ko": "숨바꼭질이에요! 코끼리가 술래예요.",
+          "audio": "voice/p1-0.mp3?v=7"
+        },
+        {
+          "speaker": "narrator",
+          "text": "He covers his eyes. A red dot is on his nose!",
+          "ko": "코끼리가 눈을 가려요. 코 위에 빨간 점이 있어요!",
+          "audio": "voice/p1-1.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "One, two, three! Hide, hide, hide!",
+          "ko": "하나, 둘, 셋! 꼭꼭 숨어라!",
+          "audio": "voice/p1-2.mp3?v=6",
+          "bubble": {
+            "x": 45,
+            "y": 30,
+            "tail": "right"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "Where are the friends?",
+          "ko": "친구들은 어디 있을까요?",
+          "audio": "voice/p1-3.mp3"
+        }
+      ]
+    },
+    {
+      "image": "2.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "Elephant looks for Pig. A tail!",
+          "ko": "코끼리가 돼지를 찾아요. 꼬리가 보여요!",
+          "audio": "voice/p2-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "Hide, hide! I see your tail!",
+          "ko": "꼭꼭 숨어라! 네 꼬리가 보인다!",
+          "audio": "voice/p2-1.mp3?v=6",
+          "bubble": {
+            "x": 45,
+            "y": 30,
+            "tail": "left"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "Elephant giggles.",
+          "ko": "코끼리가 킥킥 웃어요.",
+          "audio": "voice/p2-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "3.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "Next is the grass. A Lion jumps out!",
+          "ko": "이번에는 풀숲이에요. 사자가 튀어나와요!",
+          "audio": "voice/p3-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "Oh!",
+          "ko": "어!",
+          "audio": "voice/p3-1.mp3?v=6",
+          "bubble": {
+            "x": 29,
+            "y": 23,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "Elephant falls down. Thump, thump goes his heart!",
+          "ko": "코끼리가 넘어졌어요. 심장이 콩닥콩닥!",
+          "audio": "voice/p3-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "4.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "Next is the sea. A Whale goes whoosh!",
+          "ko": "다음은 바다예요. 고래가 푸우 하고 물을 뿜어요!",
+          "audio": "voice/p4-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "Wow! A big splash!",
+          "ko": "우와! 큰 물보라다!",
+          "audio": "voice/p4-1.mp3?v=6",
+          "bubble": {
+            "x": 27,
+            "y": 27,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "The water goes up to the sky.",
+          "ko": "물이 하늘 높이 솟아요.",
+          "audio": "voice/p4-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "5.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "Now it is night. An Owl's eyes shine!",
+          "ko": "이제 밤이에요. 부엉이의 눈이 반짝여요!",
+          "audio": "voice/p5-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "Shh. Whisper, whisper. Found you!",
+          "ko": "쉿. 속닥속닥. 찾았다!",
+          "audio": "voice/p5-1.mp3?v=6",
+          "bubble": {
+            "x": 33,
+            "y": 18,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "Elephant whispers.",
+          "ko": "코끼리가 속삭여요.",
+          "audio": "voice/p5-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "6.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "Then a cave. A Dragon sleeps, zzz!",
+          "ko": "다음은 동굴이에요. 용이 쿨쿨 자요!",
+          "audio": "voice/p6-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "Tiptoe, tiptoe. Don't wake him.",
+          "ko": "살금살금. 깨우지 마.",
+          "audio": "voice/p6-1.mp3?v=6",
+          "bubble": {
+            "x": 24,
+            "y": 22,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "Elephant tiptoes. But his nose tickles...",
+          "ko": "코끼리가 살금살금 걸어요. 그런데 코가 간질간질해요...",
+          "audio": "voice/p6-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "7.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "His nose tickles... Ah, ah, achoo!",
+          "ko": "코가 간질간질... 에, 에, 에취!",
+          "audio": "voice/p7-0.mp3"
+        },
+        {
+          "speaker": "narrator",
+          "text": "The dragon yawns and sleeps again.",
+          "ko": "용이 하품을 하고 다시 잠들어요.",
+          "audio": "voice/p7-1.mp3"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Then the red dot flies up to the sky!",
+          "ko": "그때 빨간 점이 하늘로 날아올라요!",
+          "audio": "voice/p7-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "8.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "Elephant sees it at last.",
+          "ko": "코끼리가 드디어 알아봐요.",
+          "audio": "voice/p8-0.mp3?v=7"
+        },
+        {
+          "speaker": "elephant",
+          "text": "You were there, Ladybug!",
+          "ko": "너 거기 있었구나, 무당벌레야!",
+          "audio": "voice/p8-1.mp3?v=6",
+          "bubble": {
+            "x": 44,
+            "y": 26,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "ladybug",
+          "text": "I hid the best, right?",
+          "ko": "내가 제일 잘 숨었지?",
+          "audio": "voice/p8-2.mp3",
+          "bubble": {
+            "x": 56,
+            "y": 31,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone laughs. Let's play again!",
+          "ko": "모두 웃어요. 우리 또 놀자!",
+          "audio": "voice/p8-3.mp3"
+        }
+      ]
+    }
+  ]
+}

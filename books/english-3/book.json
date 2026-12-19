@@ -1,0 +1,290 @@
+{
+  "id": "english-3",
+  "title": "The Missing Puzzle Piece",
+  "series": "영어편",
+  "level": 3,
+  "ages": "2~5세",
+  "cover": "1.webp",
+  "app": "",
+  "lang": "en",
+  "metaText": "English · Ages 2-5",
+  "captions": "one",
+  "talk": [
+    {
+      "text": "Where was the puzzle piece?",
+      "ko": "퍼즐 조각은 어디에 있었나요?",
+      "page": 6
+    },
+    {
+      "text": "Why did Teddy hide the piece?",
+      "ko": "곰인형은 왜 조각을 숨겼을까요?",
+      "page": 7
+    },
+    {
+      "text": "What can you say when you want to play together?",
+      "ko": "같이 놀고 싶을 때 뭐라고 말하면 좋을까요?",
+      "page": 8
+    }
+  ],
+  "pages": [
+    {
+      "image": "1.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "Good morning! Elephant stretches.",
+          "ko": "좋은 아침! 코끼리가 기지개를 켜요.",
+          "audio": "voice/p1-0.mp3"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Teddy hides a puzzle piece behind his back.",
+          "ko": "곰인형은 퍼즐 조각을 등 뒤에 숨겨요.",
+          "audio": "voice/p1-1.mp3?v=7"
+        },
+        {
+          "speaker": "elephant",
+          "text": "What time is it? Seven o'clock! Time to get up!",
+          "ko": "지금 몇 시지? 일곱 시! 일어날 시간이야!",
+          "audio": "voice/p1-2.mp3?v=6",
+          "bubble": {
+            "x": 47,
+            "y": 12,
+            "tail": "left"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "Elephant starts the day happy.",
+          "ko": "코끼리는 기분 좋게 하루를 시작해요.",
+          "audio": "voice/p1-3.mp3"
+        }
+      ]
+    },
+    {
+      "image": "2.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "First, a Toothbrush. Scrub, scrub!",
+          "ko": "먼저 칫솔로 양치해요. 쓱싹쓱싹!",
+          "audio": "voice/p2-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "Scrub, scrub, scrub!",
+          "ko": "쓱싹쓱싹, 쓱싹쓱싹!",
+          "audio": "voice/p2-1.mp3?v=6",
+          "bubble": {
+            "x": 33,
+            "y": 14,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "Bubbles pop from his nose. Elephant laughs.",
+          "ko": "코에서 거품이 퐁 터져요. 코끼리가 웃어요.",
+          "audio": "voice/p2-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "3.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "Play time! Let's do a Puzzle.",
+          "ko": "놀이 시간이에요! 퍼즐을 맞춰 봐요.",
+          "audio": "voice/p3-0.mp3"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Oh no! One piece is gone!",
+          "ko": "어머나! 조각이 하나 없어졌어요!",
+          "audio": "voice/p3-1.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "Where is it? It was here!",
+          "ko": "어디 있지? 여기 있었는데!",
+          "audio": "voice/p3-2.mp3?v=6",
+          "bubble": {
+            "x": 33,
+            "y": 13,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "Elephant looks and looks.",
+          "ko": "코끼리는 이리저리 찾아봐요.",
+          "audio": "voice/p3-3.mp3"
+        }
+      ]
+    },
+    {
+      "image": "4.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "Elephant sits down. He feels Sad.",
+          "ko": "코끼리가 앉았어요. 슬퍼요.",
+          "audio": "voice/p4-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "I can't finish. I am sad.",
+          "ko": "다 못 맞추겠어. 슬퍼.",
+          "audio": "voice/p4-1.mp3?v=6",
+          "bubble": {
+            "x": 66,
+            "y": 30,
+            "tail": "left"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "Teddy is nervous. Why?",
+          "ko": "곰인형은 걱정돼요. 왜 그럴까요?",
+          "audio": "voice/p4-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "5.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "To cheer up, Elephant plays a Drum.",
+          "ko": "기운을 내려고 코끼리가 북을 쳐요.",
+          "audio": "voice/p5-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "Boom, boom, boom! I feel better!",
+          "ko": "둥둥둥! 기분이 좋아졌어!",
+          "audio": "voice/p5-1.mp3?v=6",
+          "bubble": {
+            "x": 48,
+            "y": 30,
+            "tail": "left"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "Boom! Then a sound from under the bed.",
+          "ko": "둥! 그때 침대 밑에서 소리가 났어요.",
+          "audio": "voice/p5-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "6.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "Bang, bang! The sound gets louder.",
+          "ko": "쾅쾅! 침대 밑에서 소리가 점점 커져요.",
+          "audio": "voice/p6-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "Who is there?",
+          "ko": "거기 누구야?",
+          "audio": "voice/p6-1.mp3?v=6",
+          "bubble": {
+            "x": 27,
+            "y": 14,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "Teddy crawls out and falls down!",
+          "ko": "곰인형이 기어 나오다 넘어졌어요!",
+          "audio": "voice/p6-2.mp3"
+        },
+        {
+          "speaker": "narrator",
+          "text": "The puzzle piece rolls out.",
+          "ko": "퍼즐 조각이 데굴데굴 굴러 나왔어요.",
+          "audio": "voice/p6-3.mp3"
+        }
+      ]
+    },
+    {
+      "image": "7.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "Elephant puts in the piece. The puzzle is done!",
+          "ko": "코끼리가 조각을 끼웠어요. 퍼즐 완성!",
+          "audio": "voice/p7-0.mp3"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Elephant is Happy.",
+          "ko": "코끼리는 행복해요.",
+          "audio": "voice/p7-1.mp3"
+        },
+        {
+          "speaker": "bear",
+          "text": "Sorry, Elephant. I wanted to play too.",
+          "ko": "미안해, 코끼리야. 나도 같이 놀고 싶었어.",
+          "audio": "voice/p7-2.mp3",
+          "bubble": {
+            "x": 69,
+            "y": 23,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "Elephant is not angry now.",
+          "ko": "이제 코끼리는 화나지 않았어요.",
+          "audio": "voice/p7-3.mp3"
+        }
+      ]
+    },
+    {
+      "image": "8.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "It is night now. Elephant hugs Teddy.",
+          "ko": "이제 밤이에요. 코끼리가 곰인형을 안아 줘요.",
+          "audio": "voice/p8-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "What time is it? Ten o'clock! Let's play together next time. Good night!",
+          "ko": "지금 몇 시지? 열 시! 다음에는 같이 놀자. 잘 자!",
+          "audio": "voice/p8-1.mp3?v=6",
+          "bubble": {
+            "x": 37,
+            "y": 22,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "bear",
+          "text": "Good night, Elephant. Let's play tomorrow.",
+          "ko": "잘 자, 코끼리야. 내일 또 놀자.",
+          "audio": "voice/p8-2.mp3",
+          "bubble": {
+            "x": 58,
+            "y": 43,
+            "tail": "left"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "They fall asleep, warm and cozy.",
+          "ko": "둘은 포근하게 잠이 들어요.",
+          "audio": "voice/p8-3.mp3"
+        }
+      ]
+    }
+  ]
+}

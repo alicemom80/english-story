@@ -1,0 +1,307 @@
+{
+  "id": "english-2",
+  "title": "Elephant Goes to Grandma's House",
+  "series": "영어편",
+  "level": 2,
+  "ages": "2~5세",
+  "cover": "1.webp",
+  "app": "",
+  "lang": "en",
+  "metaText": "English · Ages 2-5",
+  "captions": "one",
+  "talk": [
+    {
+      "text": "How did Elephant get to Grandma's house?",
+      "ko": "코끼리는 어떻게 할머니 집에 갔나요?",
+      "page": 6
+    },
+    {
+      "text": "Who helped Elephant with the flowers?",
+      "ko": "코끼리가 꽃을 되찾도록 도와준 친구는 누구였나요?",
+      "page": 7
+    },
+    {
+      "text": "What do you want to do at Grandma's house?",
+      "ko": "할머니 집에 가면 무엇을 하고 싶나요?",
+      "page": 8
+    }
+  ],
+  "pages": [
+    {
+      "image": "1.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "Elephant has flowers and a backpack.",
+          "ko": "코끼리가 꽃과 배낭을 챙겼어요.",
+          "audio": "voice/p1-0.mp3"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Look! Green eyes peek out!",
+          "ko": "어? 초록 눈이 빼꼼 내다봐요!",
+          "audio": "voice/p1-1.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "Today we go to Grandma's House! Let's go!",
+          "ko": "오늘은 할머니 댁에 가는 날! 출발!",
+          "audio": "voice/p1-2.mp3?v=6",
+          "bubble": {
+            "x": 40,
+            "y": 19,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "Elephant feels so happy.",
+          "ko": "코끼리는 정말 행복해요.",
+          "audio": "voice/p1-3.mp3"
+        }
+      ]
+    },
+    {
+      "image": "2.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "First, a Car. Zoom, zoom, zoom!",
+          "ko": "먼저 자동차예요. 부릉부릉 달려요!",
+          "audio": "voice/p2-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "Vroom, vroom! Where are we going? To Grandma's house!",
+          "ko": "부릉부릉! 우리 어디 가요? 할머니 댁에 가요!",
+          "audio": "voice/p2-1.mp3?v=6",
+          "bubble": {
+            "x": 35,
+            "y": 18,
+            "tail": "right"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "A flower falls out. Elephant does not know.",
+          "ko": "꽃 한 송이가 떨어졌어요. 코끼리는 몰라요.",
+          "audio": "voice/p2-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "3.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "Next, a Bus. Bump, bump! Then... stop!",
+          "ko": "이번에는 버스예요. 덜컹덜컹! 그러다... 멈췄어요!",
+          "audio": "voice/p3-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "Oops! Bump!",
+          "ko": "으앗! 쿵!",
+          "audio": "voice/p3-1.mp3?v=6",
+          "bubble": {
+            "x": 46,
+            "y": 18,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "Elephant falls down. What a surprise!",
+          "ko": "코끼리가 넘어졌어요. 깜짝 놀랐어요!",
+          "audio": "voice/p3-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "4.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "Now a Train! Choo-choo into a dark tunnel.",
+          "ko": "다음은 기차예요! 칙칙폭폭, 어두운 터널로 들어가요.",
+          "audio": "voice/p4-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "I can't see! Oh no!",
+          "ko": "안 보여! 어떡해!",
+          "audio": "voice/p4-1.mp3?v=6",
+          "bubble": {
+            "x": 37,
+            "y": 27,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "Elephant is scared. What is at the end?",
+          "ko": "코끼리는 무서워요. 터널 끝에는 뭐가 있을까요?",
+          "audio": "voice/p4-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "5.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "Out of the tunnel is a blue sea.",
+          "ko": "터널을 나오니 파란 바다예요.",
+          "audio": "voice/p5-0.mp3"
+        },
+        {
+          "speaker": "narrator",
+          "text": "A Ship rocks. The flowers fly away!",
+          "ko": "배가 흔들흔들, 꽃들이 날아가요!",
+          "audio": "voice/p5-1.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "My flowers!",
+          "ko": "내 꽃! 내 꽃들!",
+          "audio": "voice/p5-2.mp3?v=6",
+          "bubble": {
+            "x": 31,
+            "y": 23,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "Elephant's eyes fill with tears.",
+          "ko": "코끼리의 눈에 눈물이 고였어요.",
+          "audio": "voice/p5-3.mp3"
+        }
+      ]
+    },
+    {
+      "image": "6.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "Last, an Airplane! Up, up in the sky.",
+          "ko": "마지막은 비행기예요! 하늘 높이 올라가요.",
+          "audio": "voice/p6-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "No flowers for Grandma. Oh no!",
+          "ko": "할머니께 드릴 꽃이 없네. 어떡하지!",
+          "audio": "voice/p6-1.mp3?v=6",
+          "bubble": {
+            "x": 65,
+            "y": 38,
+            "tail": "left"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "Elephant has one small flower. He is sad.",
+          "ko": "코끼리에게는 작은 꽃 한 송이뿐이에요. 코끼리는 슬퍼요.",
+          "audio": "voice/p6-2.mp3"
+        },
+        {
+          "speaker": "narrator",
+          "text": "But look! Frog has many flowers!",
+          "ko": "그런데 보세요! 개구리가 꽃을 많이 가지고 있어요!",
+          "audio": "voice/p6-3.mp3?v=7"
+        }
+      ]
+    },
+    {
+      "image": "7.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "Then the rain stops. A Rainbow!",
+          "ko": "그때 비가 그치고 무지개가 떴어요!",
+          "audio": "voice/p7-0.mp3"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Elephant looks back.",
+          "ko": "코끼리가 뒤를 돌아봐요.",
+          "audio": "voice/p7-1.mp3"
+        },
+        {
+          "speaker": "frog",
+          "text": "Elephant, over here! Look at the flowers!",
+          "ko": "코끼리야, 이쪽이야! 꽃들을 봐!",
+          "audio": "voice/p7-2.mp3?v=7",
+          "bubble": {
+            "x": 67,
+            "y": 41,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "elephant",
+          "text": "You were here! You found my flowers!",
+          "ko": "너 여기 있었구나! 내 꽃을 찾아 줬네!",
+          "audio": "voice/p7-3.mp3?v=7",
+          "bubble": {
+            "x": 34,
+            "y": 19,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "Elephant feels warm inside.",
+          "ko": "코끼리의 마음이 따뜻해져요.",
+          "audio": "voice/p7-4.mp3"
+        }
+      ]
+    },
+    {
+      "image": "8.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "At last, Grandma's House!",
+          "ko": "드디어 할머니 댁에 도착했어요!",
+          "audio": "voice/p8-0.mp3"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Elephant and Frog give the flowers.",
+          "ko": "코끼리와 개구리가 꽃을 드려요.",
+          "audio": "voice/p8-1.mp3"
+        },
+        {
+          "speaker": "grandma",
+          "text": "Welcome, friends! So many flowers!",
+          "ko": "어서 오렴, 친구들! 꽃이 정말 많구나!",
+          "audio": "voice/p8-2.mp3",
+          "bubble": {
+            "x": 61,
+            "y": 12,
+            "tail": "right"
+          }
+        },
+        {
+          "speaker": "elephant",
+          "text": "Grandma, we came together!",
+          "ko": "할머니, 우리 같이 왔어요!",
+          "audio": "voice/p8-3.mp3?v=6",
+          "bubble": {
+            "x": 19,
+            "y": 26,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "Everyone smiles at Grandma's house.",
+          "ko": "모두 할머니 댁에서 웃음을 지어요.",
+          "audio": "voice/p8-4.mp3"
+        }
+      ]
+    }
+  ]
+}

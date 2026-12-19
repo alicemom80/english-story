@@ -1,0 +1,345 @@
+{
+  "id": "english-1",
+  "title": "Who Ate My Lunch?",
+  "series": "영어편",
+  "level": 1,
+  "ages": "2~5세",
+  "cover": "1.webp",
+  "app": "",
+  "lang": "en",
+  "metaText": "English · Ages 2-5",
+  "captions": "one",
+  "talk": [
+    {
+      "text": "What did Elephant put in the lunch box?",
+      "ko": "코끼리는 도시락통에 무엇을 넣었나요?",
+      "page": 8
+    },
+    {
+      "text": "Who ate the food? How did Elephant know?",
+      "ko": "음식을 먹은 건 누구였나요? 코끼리는 어떻게 알았을까요?",
+      "page": 7
+    },
+    {
+      "text": "What would you do if a friend ate your food?",
+      "ko": "친구가 내 음식을 먹었다면 어떻게 하고 싶나요?",
+      "page": 8
+    }
+  ],
+  "pages": [
+    {
+      "image": "1.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "It is a picnic day! Elephant opens a big lunch box.",
+          "ko": "소풍 날이에요! 코끼리가 커다란 도시락통을 열어요.",
+          "audio": "voice/p1-0.mp3?v=7"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Look! Two little eyes shine in the corner.",
+          "ko": "보세요! 구석에서 작은 눈 두 개가 반짝여요.",
+          "audio": "voice/p1-1.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "Lunch box! Today is a picnic day!",
+          "ko": "도시락통! 오늘은 신나는 소풍 날이야!",
+          "audio": "voice/p1-2.mp3?v=6",
+          "bubble": {
+            "x": 46,
+            "y": 14,
+            "tail": "left"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "Elephant is so happy.",
+          "ko": "코끼리는 정말 신이 났어요.",
+          "audio": "voice/p1-3.mp3"
+        }
+      ]
+    },
+    {
+      "image": "2.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "What goes in the lunch box? A red apple!",
+          "ko": "도시락통에 뭘 넣을까요? 빨간 사과예요!",
+          "audio": "voice/p2-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "Apple! Yummy, yummy!",
+          "ko": "사과! 냠냠, 맛있겠다!",
+          "audio": "voice/p2-1.mp3?v=6",
+          "bubble": {
+            "x": 37,
+            "y": 12,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "mouse",
+          "text": "Shh! Just one bite!",
+          "ko": "쉿! 딱 한 입만!",
+          "audio": "voice/p2-2.mp3",
+          "bubble": {
+            "x": 74,
+            "y": 23,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "Who is that? Elephant does not hear.",
+          "ko": "누구일까요? 코끼리는 듣지 못했어요.",
+          "audio": "voice/p2-3.mp3"
+        }
+      ]
+    },
+    {
+      "image": "3.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "Next, an orange carrot! What is that sound?",
+          "ko": "다음은 주황색 당근! 그런데 무슨 소리지요?",
+          "audio": "voice/p3-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "Carrot! Crunch, crunch? Did I eat it already?",
+          "ko": "당근! 아삭아삭? 내가 벌써 먹었나?",
+          "audio": "voice/p3-1.mp3?v=6",
+          "bubble": {
+            "x": 49,
+            "y": 16,
+            "tail": "left"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "Elephant tilts his head.",
+          "ko": "코끼리가 고개를 갸웃해요.",
+          "audio": "voice/p3-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "4.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "Oh no! One cookie is gone!",
+          "ko": "어머나! 쿠키가 하나 없어졌어요!",
+          "audio": "voice/p4-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "Cookie! Where is my cookie?",
+          "ko": "쿠키! 내 쿠키 어디 갔지?",
+          "audio": "voice/p4-1.mp3?v=6",
+          "bubble": {
+            "x": 50,
+            "y": 22,
+            "tail": "left"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "Bump! Mouse falls down with the cookie.",
+          "ko": "쿵! 생쥐가 쿠키를 안고 넘어졌어요.",
+          "audio": "voice/p4-2.mp3"
+        },
+        {
+          "speaker": "mouse",
+          "text": "Oh no!",
+          "ko": "어머나!",
+          "audio": "voice/p4-3.mp3",
+          "bubble": {
+            "x": 19,
+            "y": 38,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "Mouse hides fast.",
+          "ko": "생쥐가 얼른 숨어요.",
+          "audio": "voice/p4-4.mp3"
+        }
+      ]
+    },
+    {
+      "image": "5.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "Elephant puts in a sandwich. He closes the lid.",
+          "ko": "코끼리가 샌드위치를 넣고 뚜껑을 닫아요.",
+          "audio": "voice/p5-0.mp3"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Listen! Yum, yum, yum in the box!",
+          "ko": "들어 보세요! 통 안에서 냠냠 소리가 나요!",
+          "audio": "voice/p5-1.mp3"
+        },
+        {
+          "speaker": "mouse",
+          "text": "Yum, yum, yum!",
+          "ko": "냠냠냠!",
+          "audio": "voice/p5-2.mp3",
+          "bubble": {
+            "x": 72,
+            "y": 46,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "elephant",
+          "text": "Sandwich! I did not eat it. Who is eating?",
+          "ko": "샌드위치! 난 안 먹었는데. 누가 먹고 있지?",
+          "audio": "voice/p5-3.mp3?v=6",
+          "bubble": {
+            "x": 35,
+            "y": 13,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "Elephant is scared. Who is it?",
+          "ko": "코끼리는 무서워요. 누구일까요?",
+          "audio": "voice/p5-4.mp3"
+        }
+      ]
+    },
+    {
+      "image": "6.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "The lunch box shakes and shakes!",
+          "ko": "도시락통이 덜덜덜 흔들려요!",
+          "audio": "voice/p6-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "Oh no! The lunch box moves! Juice, help me!",
+          "ko": "어떡해! 도시락통이 움직여! 주스야, 나 좀 도와줘!",
+          "audio": "voice/p6-1.mp3?v=6",
+          "bubble": {
+            "x": 49,
+            "y": 15,
+            "tail": "left"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "Elephant shuts his eyes. Mouse waves behind him.",
+          "ko": "코끼리는 눈을 꼭 감아요. 생쥐는 뒤에서 손을 흔들어요.",
+          "audio": "voice/p6-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "7.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "Elephant opens the lid slowly.",
+          "ko": "코끼리가 뚜껑을 천천히 열어요.",
+          "audio": "voice/p7-0.mp3"
+        },
+        {
+          "speaker": "narrator",
+          "text": "One, two, three... Ta-da!",
+          "ko": "하나, 둘, 셋... 짜잔!",
+          "audio": "voice/p7-1.mp3"
+        },
+        {
+          "speaker": "mouse",
+          "text": "Hic!",
+          "ko": "딸꾹!",
+          "audio": "voice/p7-2.mp3",
+          "bubble": {
+            "x": 63,
+            "y": 43,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "elephant",
+          "text": "It was you! Little lunch thief!",
+          "ko": "너였구나! 꼬마 도시락 도둑!",
+          "audio": "voice/p7-3.mp3?v=6",
+          "bubble": {
+            "x": 36,
+            "y": 12,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "Crumbs pop out. What will Elephant do?",
+          "ko": "부스러기가 퐁 튀어나와요. 코끼리는 이제 어떻게 할까요?",
+          "audio": "voice/p7-4.mp3"
+        }
+      ]
+    },
+    {
+      "image": "8.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "Elephant is not angry. He breaks the big cookie in two.",
+          "ko": "코끼리는 화내지 않아요. 큰 쿠키를 반으로 나눠요.",
+          "audio": "voice/p8-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "You are hungry. Let's eat together!",
+          "ko": "배가 고팠구나. 같이 먹자!",
+          "audio": "voice/p8-1.mp3?v=6",
+          "bubble": {
+            "x": 30,
+            "y": 14,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "mouse",
+          "text": "Thank you, Elephant! You are the best!",
+          "ko": "고마워, 코끼리야! 네가 최고야!",
+          "audio": "voice/p8-2.mp3",
+          "bubble": {
+            "x": 51,
+            "y": 37,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "elephant",
+          "text": "Yum, yum, yum! Eating together is so yummy!",
+          "ko": "냠냠냠! 같이 먹으니까 정말 맛있다!",
+          "audio": "voice/p8-3.mp3?v=6",
+          "bubble": {
+            "x": 30,
+            "y": 14,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "Elephant and Mouse are good friends now.",
+          "ko": "코끼리와 생쥐는 이제 좋은 친구예요.",
+          "audio": "voice/p8-4.mp3"
+        }
+      ]
+    }
+  ]
+}

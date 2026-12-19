@@ -1,0 +1,10 @@
+{
+  "name": "Elephant's English Stories",
+  "short_name": "Elephant's English Stories",
+  "start_url": "index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#bfe3f5",
+  "theme_color": "#bfe3f5",
+  "icons": [{ "src": "images/icon.png", "sizes": "any", "type": "image/png" }]
+}
