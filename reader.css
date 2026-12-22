@@ -246,3 +246,8 @@ body {
 .bar .btn--ko { width: auto; min-height: 44px; }
 .bar .btn--ko[hidden] { display: none; }
 .ko-img { height: 38px; width: auto; filter: drop-shadow(0 2px 3px rgba(0, 0, 0, .55)); }
+
+/* 설정 버튼과 책 넘김 컨트롤은 입력이 없으면 잠시 뒤 감춘다. */
+.pbtn, .bar, .talk__next { transition: opacity 180ms ease; }
+body.controls-idle .pbtn, body.controls-idle .bar, body.controls-idle .talk__next { opacity: 0; }
+@media (prefers-reduced-motion: reduce) { .pbtn, .bar, .talk__next { transition: none; } }
