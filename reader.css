@@ -243,9 +243,9 @@ body {
   font: 400 clamp(15px, 3vmin, 26px) var(--title-font); line-height: 1.35; text-align: center;
   text-wrap: balance; word-break: keep-all; box-shadow: 0 3px 8px rgba(0, 0, 0, .3); pointer-events: none;
 }
-.bar .btn--ko { width: auto; min-height: 44px; }
+.bar .btn--ko { width: 40px; min-width: 40px; min-height: 40px; flex: 0 0 40px; }
 .bar .btn--ko[hidden] { display: none; }
-.ko-img { height: 38px; width: auto; filter: drop-shadow(0 2px 3px rgba(0, 0, 0, .55)); }
+.ko-img { display: block; height: 28px; width: 28px; object-fit: contain; filter: drop-shadow(0 2px 3px rgba(0, 0, 0, .55)); }
 
 /* 설정 버튼과 책 넘김 컨트롤은 입력이 없으면 잠시 뒤 감춘다. */
 .pbtn, .bar, .talk__next { transition: opacity 180ms ease; }
