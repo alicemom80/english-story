@@ -246,7 +246,13 @@ body {
 }
 #ko-btn { width: 56px; min-width: 56px; min-height: 52px; flex: 0 0 56px; }
 .bar .btn--ko[hidden] { display: none; }
-#ko-img { display: block; width: 44px; height: 44px; object-fit: contain; filter: drop-shadow(0 2px 3px rgba(0, 0, 0, .55)); }
+#ko-label {
+  display: grid; place-items: center; width: 44px; height: 44px; flex: none;
+  border: 3px solid rgba(45, 39, 68, .22); border-radius: 50%;
+  background: #fffdf5; color: var(--ink); font: 400 18px var(--title-font); line-height: 1;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, .22);
+}
+#ko-btn.is-on #ko-label { background: #45bceb; color: #fff; border-color: #fff; }
 
 /* 설정 버튼과 책 넘김 컨트롤은 입력이 없으면 잠시 뒤 감춘다. */
 .pbtn, .bar, .talk__next { transition: opacity 180ms ease; }

@@ -26,7 +26,7 @@ const $ = (id) => document.getElementById(id);
 const els = {
   start: $("start"), cover: $("cover"), title: $("title"), meta: $("meta"), startBtn: $("start-btn"),
   copyright: $("copyright"), book: $("book"), pageImg: $("page-img"), big: $("big"), lines: $("lines"),
-  bubbles: $("bubbles"), stage: document.querySelector(".stage"), prev: $("prev"), next: $("next"), replay: $("replay"), pause: $("pause"), pauseIcon: $("pause-icon"), count: $("count"), ko: $("ko-line"), koBtn: $("ko-btn"), koImg: $("ko-img"),
+  bubbles: $("bubbles"), stage: document.querySelector(".stage"), prev: $("prev"), next: $("next"), replay: $("replay"), pause: $("pause"), pauseIcon: $("pause-icon"), count: $("count"), ko: $("ko-line"), koBtn: $("ko-btn"), koLabel: $("ko-label"),
   talk: $("talk"), talkImg: $("talk-img"), talkQ: $("talk-q"), talkKo: $("talk-ko"), talkNext: $("talk-next"),
   end: $("end"), endImg: $("end-img"),
   error: $("error"), errorText: $("error-text"), toast: $("toast"),
@@ -308,7 +308,7 @@ function setKoText(clip) {
 function setKoOn(value) {
   koOn = value;
   try { localStorage.setItem(KO_KEY, value ? "1" : "0"); } catch { /* 저장이 막혀도 그대로 쓴다 */ }
-  els.koImg.src = value ? "images/ui/ko-on.webp" : "images/ui/ko-off.webp";
+  els.koLabel.classList.toggle("is-on", value);
   els.koBtn.setAttribute("aria-pressed", String(value));
   drawKo();
 }
